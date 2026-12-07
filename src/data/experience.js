@@ -16,7 +16,7 @@ export const experiences = [
         id: 1,
         company: "Valentiz Venture Services Pvt. Ltd.",
         role: "Full Stack Developer",
-        duration: "July 2025 - Present",
+        duration: "July 2025 - Nov 2026",
         location: "Chandrapur",
         type: "Full Time",
 
@@ -46,7 +46,7 @@ export const experiences = [
         company: "Tzar Digital Marketing Agency",
         role: "Web Developer",
         duration: "July 2023 - Nov 2024",
-        location: "Remote (Mumbai)",
+        location: "Mumbai (Remote)",
         type: "Full Time",
 
         technologies: [

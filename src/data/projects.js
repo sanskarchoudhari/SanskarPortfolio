@@ -1,14 +1,49 @@
+import VVSPLImage from "../assets/projects/v2spl.png";
 import hrmsImage from "../assets/projects/tzar.png";
 import tzarImage from "../assets/projects/tzar.png";
-import blue7vetsImage from "../assets/projects/tzar.png";
+import blue7vetsImage from "../assets/projects/blue7vets.png";
 import unazoImage from "../assets/projects/tzar.png";
-import lfcsmauImage from "../assets/projects/tzar.png";
+import lfcsmauImage from "../assets/projects/lfcsmau.png";
 import diyGuruImage from "../assets/projects/tzar.png";
-import mahaarajaaImage from "../assets/projects/tzar.png";
+import mahaarajaaImage from "../assets/projects/mahaarajaa_life.png";
 
 export const projects = [
+
   {
     id: 1,
+    title: "VVSPL Corporate Website",
+    category: "React.js",
+    type: "Corporate Business Website",
+    image: VVSPLImage,
+
+    description:
+      "A professional corporate website for Valentiz Venture Services Pvt. Ltd. (VVSPL), showcasing its technology, FinTech, software development, AI, cloud services, cybersecurity, and digital transformation solutions. The website provides company information, service details, business capabilities, career opportunities, and contact information.",
+
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "Responsive Design",
+    ],
+
+    features: [
+      "Corporate Company Profile",
+      "Technology & FinTech Services Showcase",
+      "Service and Capabilities Sections",
+      "Featured Projects Portfolio",
+      "Office Locations & Contact Information",
+      "Certifications & Recognition",
+      "Career Opportunities",
+      "Responsive Website Design",
+    ],
+
+    live: "https://v2spl.com/",
+    github: "",
+    featured: true,
+  },
+  {
+    id: 2,
     title: "HR Management System",
     category: "React.js",
     type: "Full Stack Application",
@@ -36,7 +71,7 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
     title: "TZAR Company Website",
     category: "Next.js",
     type: "Business Website",
@@ -64,7 +99,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: "Blue7Vets",
     category: "WordPress",
     type: "Business Website",
@@ -91,7 +126,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "Unazo Global",
     category: "WordPress",
     type: "Business Website",
@@ -118,7 +153,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Little Flower School",
     category: "WordPress",
     type: "Educational Website",
@@ -140,13 +175,13 @@ export const projects = [
       "Content Management",
     ],
 
-    live: "https://lfcsmau.co",
+    live: "https://lfgos.com/",
     github: "",
     featured: false,
   },
 
   {
-    id: 6,
+    id: 7,
     title: "DIY Guru",
     category: "WordPress",
     type: "Business Website",
@@ -173,7 +208,7 @@ export const projects = [
   },
 
   {
-    id: 7,
+    id: 8,
     title: "Mahaarajaa",
     category: "Shopify",
     type: "E-Commerce Website",

@@ -1,7 +1,7 @@
 import { TypeAnimation } from "react-type-animation";
 import { FaGithub, FaLinkedin, FaDownload, FaEnvelope } from "react-icons/fa";
 
-import profileImage from "../../../assets/images/profile.png";
+import profileImage from "../../../assets/images/Sanskar_photo.jpeg";
 import resumePDF from "../../../assets/resume/Sanskar_Choudhari_Resume.pdf";
 
 function Hero() {
