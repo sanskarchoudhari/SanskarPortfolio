@@ -6,6 +6,7 @@ import unazoImage from "../assets/projects/tzar.png";
 import lfcsmauImage from "../assets/projects/lfcsmau.png";
 import diyGuruImage from "../assets/projects/tzar.png";
 import mahaarajaaImage from "../assets/projects/mahaarajaa_life.png";
+import GlobalCopierImage from "../assets/projects/globalcopier.png";
 
 export const projects = [
 
@@ -98,8 +99,41 @@ export const projects = [
     featured: true,
   },
 
+
   {
     id: 4,
+    title: "Global Copier",
+    category: "WordPress",
+    type: "E-commerce / Business Website",
+    image: GlobalCopierImage,
+
+    description:
+      "A professional business website developed for Global Copier Machines Trading LLC, showcasing its range of used copiers, multifunction printers, production machines, printer spare parts, and consumables. The website helps customers explore available products, discover brands, and submit business enquiries.",
+
+    technologies: [
+      "WordPress",
+      "Elementor",
+      "CSS",
+      "Responsive Design",
+    ],
+
+    features: [
+      "Product & Category Showcase",
+      "Used Copiers and Printer Listings",
+      "Spare Parts & Consumables Showcase",
+      "Brand Portfolio Section",
+      "Business Enquiry Form",
+      "WhatsApp Contact Integration",
+      "Responsive Website Design",
+    ],
+
+    live: "https://globalcopier.ae/",
+    github: "",
+    featured: false,
+  },
+
+  {
+    id: 5,
     title: "Blue7Vets",
     category: "WordPress",
     type: "Business Website",
@@ -126,7 +160,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Unazo Global",
     category: "WordPress",
     type: "Business Website",
@@ -153,7 +187,7 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 7,
     title: "Little Flower School",
     category: "WordPress",
     type: "Educational Website",
@@ -181,7 +215,7 @@ export const projects = [
   },
 
   {
-    id: 7,
+    id: 8,
     title: "DIY Guru",
     category: "WordPress",
     type: "Business Website",
@@ -208,7 +242,7 @@ export const projects = [
   },
 
   {
-    id: 8,
+    id: 9,
     title: "Mahaarajaa",
     category: "Shopify",
     type: "E-Commerce Website",
